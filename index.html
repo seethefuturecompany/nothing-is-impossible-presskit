@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nothing Is Impossible — Press &amp; Creator Kit | STF Gaming</title>
+  <meta name="description" content="Official Press &amp; Creator Kit for Nothing Is Impossible — chaotic 8-player physics moving co-op with 3D proximity voice chat and built-in Twitch Chat Chaos. Free 3-level Steam Demo live now." />
+  <meta property="og:title" content="Nothing Is Impossible — Press &amp; Creator Kit" />
+  <meta property="og:description" content="8-player chaotic physics moving co-op with 3D proximity voice &amp; zero-setup Twitch Chat Chaos. Free Steam Demo live now!" />
+  <meta property="og:image" content="assets/header_capsule.png" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181c26;
+      --border: #272d3d;
+      --accent: #ffb800;
+      --accent2: #ff5c38;
+      --twitch: #9146ff;
+      --text: #eef1f7;
+      --muted: #9aa4b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px 20px 80px; }
+    .hero {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: linear-gradient(135deg, #1b2030, #12151e);
+      margin-bottom: 32px;
+    }
+    .hero-img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.88);
+    }
+    .hero-body {
+      padding: 28px 32px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 184, 0, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(255, 184, 0, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; line-height: 1.15; margin-bottom: 10px; }
+    .tagline { font-size: 17px; color: var(--muted); max-width: 650px; }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; opacity: 0.95; }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #111; }
+    .btn-secondary { background: #23293a; color: var(--text); border: 1px solid var(--border); }
+    .grid-2 { display: grid; grid-template-columns: 320px 1fr; gap: 24px; margin-bottom: 32px; }
+    @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 { font-size: 22px; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+    h3 { font-size: 16px; color: var(--accent); margin: 16px 0 6px; }
+    .fact-list { list-style: none; }
+    .fact-list li {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .fact-list li:last-child { border-bottom: none; }
+    .fact-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .twitch-box {
+      background: linear-gradient(135deg, rgba(145, 70, 255, 0.18), rgba(255, 92, 56, 0.10));
+      border: 1px solid rgba(145, 70, 255, 0.5);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .twitch-pill {
+      display: inline-block;
+      background: var(--twitch);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 14px; }
+    .step {
+      background: rgba(15, 17, 23, 0.65);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 14px;
+    }
+    .step strong { color: #fff; display: block; margin-bottom: 4px; }
+    .feature-list { padding-left: 18px; }
+    .feature-list li { margin-bottom: 8px; color: #dbe2f0; }
+    .gif-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .media-item {
+      background: #12151f;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .media-item img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .media-cap { padding: 10px 12px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .copy-box {
+      background: #10131c;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: #d7deee;
+      white-space: pre-wrap;
+      margin-top: 8px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <img class="hero-img" src="assets/keyart_wide.png" alt="Nothing Is Impossible Key Art" onerror="this.src='assets/header_capsule.png'" />
+      <div class="hero-body">
+        <div>
+          <span class="badge">Free 3-Level Steam Demo Live • Press &amp; Creator Kit</span>
+          <h1>Nothing Is Impossible</h1>
+          <p class="tagline">Chaotic physics moving co-op for up to <strong>8 players</strong>. Haul a piano down a stairwell, drive an open-bed truck on icy roads, scream in 3D proximity voice chat, and let your <strong>Twitch chat trigger disasters live</strong>.</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="https://store.steampowered.com/app/4367480/?utm_source=presskit&utm_medium=web&utm_campaign=demo_sprint" target="_blank" rel="noopener">Play Free Demo &amp; Wishlist on Steam</a>
+            <a class="btn btn-secondary" href="mailto:seethefuturecompany@gmail.com?subject=Nothing%20Is%20Impossible%20-%20Press%20%2F%20Creator%20Key%20Request">Request Full-Game Keys</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="twitch-box">
+      <span class="twitch-pill">Built for Streamers &amp; Content Creators</span>
+      <h2>Zero-Setup Built-In Twitch Chat Chaos</h2>
+      <p style="color:#dbe2f0;">No OAuth login, no bot tokens, no extensions required. Host a lobby, type any Twitch channel name, and let your chat sabotage your moving crew live:</p>
+      <div class="steps">
+        <div class="step">
+          <strong>1. Type Your Channel Name</strong>
+          Read-only anonymous Twitch IRC connection works straight inside the game (and free demo).
+        </div>
+        <div class="step">
+          <strong>2. Chat Votes 1, 2, or 3</strong>
+          Every 70 seconds, a live 25-second poll opens with 3 context-aware disasters.
+        </div>
+        <div class="step">
+          <strong>3. Instant Physics Chaos</strong>
+          Earthquakes, Butterfingers, Flat Tires, Runaway Dogs, Gusts of Wind, Detergent Spills, or Blackouts!
+        </div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <aside class="card">
+        <h2>Fact Sheet</h2>
+        <ul class="fact-list">
+          <li><span class="fact-label">Developer &amp; Publisher</span>STF Gaming (See The Future)</li>
+          <li><span class="fact-label">Status</span>Free 3-Level Steam Demo Live<br/>Full 22-Level Version: Coming Soon (In Review)</li>
+          <li><span class="fact-label">Platforms</span>Windows, macOS, Linux &amp; Steam Deck (Native)</li>
+          <li><span class="fact-label">Players</span>1–8 Online Co-op, Local Split-Screen, Remote Play Together, True Solo Mode</li>
+          <li><span class="fact-label">Genre</span>Physics Co-op / Party / Moving Simulator</li>
+          <li><span class="fact-label">Languages (10)</span>English, Turkish, German, Spanish, Portuguese (BR), Russian, Simplified Chinese, French, Japanese, Korean</li>
+          <li><span class="fact-label">Steam App IDs</span>Main: 4367480 · Demo: 5525080</li>
+          <li><span class="fact-label">Monetization / Streaming</span>100% cleared for monetized YouTube, Twitch, Kick &amp; TikTok videos. Built-in procedural trailer music is DMCA-free.</li>
+          <li><span class="fact-label">Press &amp; Creator Contact</span><a href="mailto:seethefuturecompany@gmail.com">seethefuturecompany@gmail.com</a></li>
+        </ul>
+      </aside>
+
+      <main class="card">
+        <h2>About the Game</h2>
+        <p style="margin-bottom:14px; color:#dbe2f0;">
+          <strong>Moving day. What could go wrong?</strong> In <em>Nothing Is Impossible</em>, up to 8 friends work together to clear out a house, cram furniture into an open-bed truck, and drive it across winding roads and icy mountain passes without shattering the cargo—while the customer watches every mistake.
+        </p>
+        <h3>Key Features</h3>
+        <ul class="feature-list">
+          <li><strong>Up to 8-Player Online Co-op + Split-Screen:</strong> Play online via Steam, with Remote Play Together, local gamepads, or true Solo mode.</li>
+          <li><strong>3D Proximity Voice Chat:</strong> Hear your friend's scream fade as they tumble down a spiral staircase with the fridge.</li>
+          <li><strong>Built-In Twitch Chat Chaos:</strong> Viewers vote 1/2/3 in chat to drop live disasters on your crew (no login needed).</li>
+          <li><strong>Real Physics Hands &amp; Open-Bed Truck Driving:</strong> Hold furniture by exact grip points, toss boxes off balconies, lower TVs on ropes, unscrew wardrobes—then try not to launch everything off the truck bed on a sharp turn.</li>
+          <li><strong>Living Cargo:</strong> A cat that wriggles free, a rogue robot vacuum, and a parrot with opinions.</li>
+          <li><strong>22 Wild Locations (3 in Free Demo):</strong> Apartments, spiral staircase, mountain lodge, burning house, flood, museum night, Bosphorus mansion, ferry island, skyscraper &amp; observatory.</li>
+          <li><strong>Level Editor &amp; Steam Workshop:</strong> Plus Versus, Speedrun, Party Mode (moon gravity, icy floors, body swaps!), 60 achievements &amp; 20 company ranks.</li>
+        </ul>
+
+        <h3>What's in the Free Steam Demo?</h3>
+        <p style="color:#dbe2f0;">3 complete playable levels (<strong>Seaside Flat</strong>, <strong>Duplex</strong>, and <strong>House on Fire</strong>), full 8-player online co-op, 3D proximity voice, Twitch Chat Chaos, and automatic save transfer to the full game.</p>
+      </main>
+    </div>
+
+    <section class="card">
+      <h2>Gameplay GIFs (Ready for Articles, Newsletters &amp; Social)</h2>
+      <div class="gif-grid">
+        <div class="media-item">
+          <img src="assets/gif-1-stairs-chaos.gif" alt="Stairs &amp; Carrying Physics Chaos" />
+          <div class="media-cap"><span>House &amp; Stairs Chaos</span><a href="assets/gif-1-stairs-chaos.gif" download>Download GIF</a></div>
+        </div>
+        <div class="media-item">
+          <img src="assets/gif-2-truck-physics.gif" alt="Open-Bed Truck Driving Physics" />
+          <div class="media-cap"><span>Open-Bed Truck Physics</span><a href="assets/gif-2-truck-physics.gif" download>Download GIF</a></div>
+        </div>
+        <div class="media-item">
+          <img src="assets/gif-3-fire-chaos.gif" alt="House on Fire &amp; Disasters" />
+          <div class="media-cap"><span>House on Fire &amp; Disasters</span><a href="assets/gif-3-fire-chaos.gif" download>Download GIF</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>High-Resolution Screenshots &amp; Capsules</h2>
+      <div class="gallery">
+        <div class="media-item"><img src="assets/oynanis-1.png" alt="Gameplay 1" /><div class="media-cap"><span>Gameplay 1</span><a href="assets/oynanis-1.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/oynanis-2.png" alt="Gameplay 2" /><div class="media-cap"><span>Gameplay 2</span><a href="assets/oynanis-2.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/oynanis-3.png" alt="Gameplay 3" /><div class="media-cap"><span>Gameplay 3</span><a href="assets/oynanis-3.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/disari-1.png" alt="Exterior Levels 1" /><div class="media-cap"><span>Exteriors 1</span><a href="assets/disari-1.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/disari-2.png" alt="Exterior Levels 2" /><div class="media-cap"><span>Exteriors 2</span><a href="assets/disari-2.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/ici-1.png" alt="Interior Levels 1" /><div class="media-cap"><span>Interiors 1</span><a href="assets/ici-1.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/ici-2.png" alt="Interior Levels 2" /><div class="media-cap"><span>Interiors 2</span><a href="assets/ici-2.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/header_capsule.png" alt="Header Capsule" /><div class="media-cap"><span>Header Capsule</span><a href="assets/header_capsule.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/main_capsule.png" alt="Main Capsule" /><div class="media-cap"><span>Main Capsule</span><a href="assets/main_capsule.png" download>PNG</a></div></div>
+        <div class="media-item"><img src="assets/logo.svg" alt="Vector Logo" style="object-fit:contain; padding:18px; background:#0d1018;" /><div class="media-cap"><span>Transparent Logo</span><a href="assets/logo.svg" download>SVG</a></div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Quick Copy for Video Descriptions &amp; Articles</h2>
+      <div class="copy-box">Nothing Is Impossible is a chaotic 8-player physics moving co-op game with 3D proximity voice chat, open-bed truck driving, and zero-setup Twitch Chat Chaos.
+Play the Free 3-Level Demo &amp; Wishlist on Steam: https://store.steampowered.com/app/4367480/</div>
+    </section>
+
+    <footer>
+      © 2026 STF Gaming (See The Future). All press assets on this page may be freely used for editorial coverage, thumbnails, streams, and videos.
+    </footer>
+  </div>
+</body>
+</html>
